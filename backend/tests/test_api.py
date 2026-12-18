@@ -87,7 +87,7 @@ def test_demo_student_has_rich_data():
     t = client.post("/api/auth/demo").json()["token"]
     ins = client.get("/api/insights", headers=auth(t)).json()
     assert ins["summary"]["total_days"] > 50
-    assert not ins["summary"]["logged_today"]      # сегодня жюри отмечает само
+    assert not ins["summary"]["logged_today"]      # сегодня посетитель отмечает сам
     assert ins["overload"] is not None
     assert len(ins["patterns"]["patterns"]) >= 2
     exps = client.get("/api/experiments", headers=auth(t)).json()["experiments"]
