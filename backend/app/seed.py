@@ -182,7 +182,7 @@ def ensure_demo_school(conn, today: date) -> int:
 
 
 def create_demo_student(conn, today: date) -> int:
-    """Отдельный демо-аккаунт для каждого посетителя: жюри может отмечать дни,
+    """Отдельный демо-аккаунт для каждого посетителя: посетители могут отмечать дни,
     не мешая друг другу. Данные — до вчерашнего дня, «сегодня» можно отметить самому."""
     school_id = ensure_demo_school(conn, today)
     cls = conn.execute("SELECT id FROM classes WHERE school_id = ? AND name = '10Б'", (school_id,)).fetchone()
