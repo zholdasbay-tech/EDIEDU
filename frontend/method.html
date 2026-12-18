@@ -113,20 +113,20 @@
   <h2 id="demo">О демо-данных</h2>
   <p>Демо-аккаунты и демо-школа заполнены <b>синтетическими</b> данными. Их генерирует программа (<code>backend/app/seed.py</code>), в которую мы заложили известные связи: недосып повышает стресс, вечерний экран ухудшает сон, перед контрольными растёт нагрузка. Автотесты проверяют две вещи: аналитика эти связи находит, а на чистом случайном шуме ничего не находит. Это проверка того, что метод работает. Эффективность на реальных людях мы не заявляем.</p>
 
-  <h2 id="stack">Что сделали мы и что взяли готовое</h2>
+  <h2 id="stack">Что сделано в проекте и что взято готовым</h2>
   <table class="plain">
     <thead><tr><th>Часть</th><th>Кто</th></tr></thead>
     <tbody>
-      <tr><td>Идея, сценарии, вопросы дневника и их формулировки</td><td class="ours">команда</td></tr>
-      <tr><td>Аналитика: выбор пар, порогов, тестов, формула индекса, перевод результатов в понятные фразы (<code>analytics.py</code>)</td><td class="ours">команда</td></tr>
-      <tr><td>Школьная агрегация с k-анонимностью и сигналами (<code>school.py</code>)</td><td class="ours">команда</td></tr>
-      <tr><td>Генератор синтетических данных и тесты (<code>seed.py</code>, <code>tests/</code>)</td><td class="ours">команда</td></tr>
-      <tr><td>API, схема базы, авторизация, интерфейс, графики на чистом SVG</td><td class="ours">команда</td></tr>
+      <tr><td>Идея, сценарии, вопросы дневника и их формулировки</td><td class="ours">автор проекта</td></tr>
+      <tr><td>Аналитика: выбор пар, порогов, тестов, формула индекса, перевод результатов в понятные фразы (<code>analytics.py</code>)</td><td class="ours">автор проекта</td></tr>
+      <tr><td>Школьная агрегация с k-анонимностью и сигналами (<code>school.py</code>)</td><td class="ours">автор проекта</td></tr>
+      <tr><td>Генератор синтетических данных и тесты (<code>seed.py</code>, <code>tests/</code>)</td><td class="ours">автор проекта</td></tr>
+      <tr><td>API, схема базы, авторизация, интерфейс, графики на чистом SVG</td><td class="ours">автор проекта</td></tr>
       <tr><td>FastAPI, Uvicorn, Pydantic — веб-сервер и проверка данных</td><td class="theirs">open-source</td></tr>
       <tr><td>pandas, NumPy, SciPy — таблицы и готовые статистические тесты (Спирмен, Манн–Уитни, регрессия)</td><td class="theirs">open-source</td></tr>
       <tr><td>SQLite — база данных</td><td class="theirs">open-source</td></tr>
       <tr><td>Шрифты Literata, Onest, Caveat</td><td class="theirs">Google Fonts</td></tr>
-      <tr><td>ИИ-ассистент (Claude) — помощь в написании части кода и текстов. Всё проверено командой.</td><td class="theirs">инструмент ИИ</td></tr>
+      <tr><td>ИИ-ассистент (Claude) — помощь в написании части кода и текстов. Всё проверено вручную.</td><td class="theirs">инструмент ИИ</td></tr>
     </tbody>
   </table>
 
@@ -138,6 +138,6 @@
     <li>Sweeney L. k-Anonymity: A Model for Protecting Privacy. <i>Int J Uncertainty, Fuzziness and Knowledge-Based Systems</i>, 2002.</li>
   </ul>
 </main>
-<footer class="foot"><div class="wrap"><span>EdiEdu · VENTUREHACK 2026</span><span><a href="/">На главную</a></span></div></footer>
+<footer class="foot"><div class="wrap"><span>EdiEdu</span><span><a href="/">На главную</a></span></div></footer>
 </body>
 </html>
